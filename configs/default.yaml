@@ -1,0 +1,12 @@
+input_dim: 7310
+num_actions: 82
+embed_dim: 512
+num_layers: 6
+num_heads: 8
+dropout: 0.1
+lr: 1e-4
+weight_decay: 1e-5
+batch_size: 256
+num_epochs: 10
+device: "cuda"
+game_mode: "4p-red-half"
